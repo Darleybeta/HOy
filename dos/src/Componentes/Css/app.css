@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #dbcccc;
+}
+
+.converter-container {
+  background: #d1bebe;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 40px auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+input, select {
+  margin: 8px;
+  padding: 8px;
+  font-size: 16px;
+}
+
+.date-filters {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.date-filters label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
